@@ -1,0 +1,9 @@
+{
+  "name": "Deutsch Notiz – German Study Notebook",
+  "short_name": "Deutsch Notiz",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f1e7",
+  "theme_color": "#183c32",
+  "description": "German vocabulary, grammar, topic notes and automatic flashcards."
+}
